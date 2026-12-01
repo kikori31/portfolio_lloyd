@@ -80,7 +80,13 @@ header .menu_wrap .search_open_wrap .search_container .recent_secarch_g .recent_
     font-size: var(--font-size-s); color:var(--color-search-re); 
     text-align: center;
 }
-header .menu_wrap .search_open_wrap .search_container .close_btn{position:absolute; right:0%; top:7%;}
+header .menu_wrap .search_open_wrap .search_container .close_btn{
+    position:absolute;
+    max-width:var(--width-desk);
+    display: flex; justify-content:flex-end;
+    right:0%; 
+    top:7%;
+}
 header .menu_wrap .search_open_wrap .search_container .close_btn img{}
 
 
@@ -274,11 +280,20 @@ main .new_sec .contents li .like_btn {position: absolute; top:3%; right:5%;}
 
 
 /* 5행 다이아몬드 섹션 --------------------------------------------------------- */
-main .diamond_wrap{background-color: #4e4e4e; height:calc(100vw * 820 /1920); overflow: hidden; /*  가로 스크롤 생겨서 hidden 값 줌 */} 
-main .diamond_wrap .dia_container {width:var(--width-desk); display: flex; padding: 60px 0 50px 0; align-items: center; margin: 0 auto;}
+main .diamond_wrap{background-color: #4e4e4e; /* height:calc(100vw * 820 /1920); */ overflow: hidden; /*  가로 스크롤 생겨서 hidden 값 줌 */} 
+main .diamond_wrap .dia_container {
+    max-width:var(--width-desk); 
+    display: flex; 
+    padding: 60px 0; 
+    justify-content: center; 
+    margin: 0 auto;
+}
 main .diamond_wrap .dia_container .left_container {
-    width: 40%; padding-right: 40px; flex-shrink: 0;
-    z-index: 10; position: relative; 
+    width: 40%; 
+    padding: 80px 0;
+    flex-shrink: 0;
+    z-index: 10; 
+    position: relative;
 } 
 main .diamond_wrap .dia_container .left_container * {color:var(--color-light);}
 main .diamond_wrap .dia_container .left_container .dia-textbnr { position: relative; z-index: 10; }
@@ -299,19 +314,26 @@ main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .
 main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .diatext .dia_text_g .dia_prod_desc .name {
     font-size:var(--font-size-lab); margin-bottom: 18px; font-weight: var(--font-weight-sb);
 }
-main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .diatext .dia_text_g .dia_prod_desc .summary {margin-bottom: 35px; font-size:var( --font-size-gift);}
+main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .diatext .dia_text_g .dia_prod_desc .summary {
+    margin-bottom: 35px; 
+    font-size:var( --font-size-gift);
+}
 main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .diatext .dia_text_g .dia_prod_desc .summary span { /* 설명 */
     display:block; line-height:1.5; font-weight: var(--font-weight-th);
 } 
-main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .diatext .dia_text_g .dia_prod_desc .price {font-size:var(--font-size-subtitle); margin-bottom: 100px;}
+main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .diatext .dia_text_g .dia_prod_desc .price {
+    font-size:var(--font-size-subtitle); 
+    margin-bottom: 70px;
+}
 main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .diatext .dia_view {
-    border: 0.6px solid var(--color-light); display: block; width:132px; height: 36px; font-weight: var(--font-weight-th);
+    border: 0.6px solid var(--color-light); 
+    width:132px; height: 36px; font-weight: var(--font-weight-th);
     display: flex; justify-content: center; align-items: center; font-size:var(--font-size-catetext);
 }
-.nav-buttons {
-    display: flex;
+main .diamond_wrap .dia_container .left_container.nav-buttons {
+    /* display: flex;
     gap: 22px;
-    margin-top: 32px;
+    margin-top:70px; */
 }
 .nav-btn {
     background: none;
@@ -323,20 +345,28 @@ main .diamond_wrap .dia_container .left_container .dia-textbnr .swiper-wrapper .
     padding: 4px;
     transition: opacity 0.2s ease, transform 0.2s ease;
     }
-.nav-buttons .swiper-button-prev, 
-.nav-buttons .swiper-button-next {width:28px; height:28px;}
-.nav-buttons .swiper-button-prev {transform: translateY(280px) translateX(-10px);}
-.nav-buttons .swiper-button-next {transform: translateY(280px) translateX(-560px)}
-main .diamond_wrap .dia_container .right_container {width: 58%; position: relative;}
+/* 화살표(전,후)  */
+main .diamond_wrap .dia_container .left_container .nav-buttons .swiper-button-prev,
+main .diamond_wrap .dia_container .left_container .nav-buttons .swiper-button-next {
+    width:28px; 
+    height:28px;
+}
+main .diamond_wrap .dia_container .left_container .nav-buttons .swiper-button-prev {transform:translateX(-10px) translateY(280px);}
+main .diamond_wrap .dia_container .left_container .nav-buttons .swiper-button-next {transform:translateX(-550px) translateY(280px);}
+main .diamond_wrap .dia_container .right_container {
+    /* width: 58%;  */
+    width:58%;
+    position: relative;
+}
 main .diamond_wrap .dia_container .right_container .dia-imgbnr {
     width:60%;
-    height: 100%;
+    /* height: 100%; */
     overflow: visible; /* 오른쪽 슬라이드가 넘쳐서 보일 수 있도록 필수 */
     }
 main .diamond_wrap .dia_container .right_container .dia-imgbnr .swiper-wrapper {}
 main .diamond_wrap .dia_container .right_container .dia-imgbnr .swiper-wrapper .swiper-slide {
     width: 100%; /* 메인 Active 이미지 기준 너비 */
-    height: 100%;
+    /* height: 100%; */
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     border-radius: 4px;
     overflow: hidden;
@@ -344,7 +374,9 @@ main .diamond_wrap .dia_container .right_container .dia-imgbnr .swiper-wrapper .
     }
 main .diamond_wrap .dia_container .right_container .dia-imgbnr .swiper-wrapper img {
     width: 100%;
-    height: 100%;
+    max-width:539px;
+    aspect-ratio: 539 / 714;
+    /* height: 100%; */
     object-fit: cover;
     display: block;
     }
@@ -375,6 +407,7 @@ main .watch_sec .item_wrap .item_contents {
 }
 /* 각각 li */
 main .watch_sec .item_wrap .item_contents .item_all_list {
+    /*  */
     flex:1;
     min-width:0;
 }
