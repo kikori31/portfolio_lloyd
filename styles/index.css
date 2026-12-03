@@ -13,8 +13,15 @@ header .menu_wrap .logo a img {}
 
 /* 메인메뉴 시작 --------------------------------------------------------- */
 header .menu_wrap nav {} 
-header .menu_wrap nav .main_menu {display:flex; justify-content:space-between; width:711px;} 
-header .menu_wrap nav .main_menu > li {line-height:83px; padding:0 10px;} /* padding:10px 10px 글자 지나서도 잡히게 패딩 값 적용 */
+header .menu_wrap nav .main_menu {
+    display:flex;
+    gap:38px;
+    /* width:711px; */
+}
+header .menu_wrap nav .main_menu > li {
+    line-height:83px; 
+    padding:0 10px;/* padding:10px 10px 글자 지나서도 잡히게 패딩 값 적용 */ 
+} 
 header .menu_wrap nav .main_menu li a { /* best~런칭캘린더 메뉴까지 */
     position: relative; /* .menu_wrap nav a::after 포지션 주기 위해서 position:relative 줌 */
     font-weight: var(--font-weight-m);
@@ -130,7 +137,7 @@ main{}
 main  .hero .hero-banner {} /* 9.18 추가 height:calc(100vw * 904 /1920);   기존값 : height:904px; */ 
 main  .hero .hero-banner > .swiper-wrapper {}
 main  .hero .hero-banner > .swiper-wrapper > .swiper-slide {
-    height:calc(100vw * 850 /1920); 
+    height:calc(100vw * 850 /1920);
     background-size: cover; background-position: center; /* 여기서부터 추가 */ position: relative;
 }
 main  .hero .hero-banner .swiper-wrapper .hero1{
@@ -149,7 +156,7 @@ main  .hero .hero-banner .swiper-wrapper .swiper-slide .title_g {
     /* 여기서부터 추가 */
     max-width:var(--width-desk); position: relative; width:100%; height:100%;
     padding: 0 80px; box-sizing: border-box;
-}
+} 
 main  .hero .hero-banner .swiper-wrapper .swiper-slide .title_g{}
 main  .hero .hero-banner .swiper-wrapper .swiper-slide .title_g .right_title { /* .swiper-slide-active 추가  */
     position: absolute; top:46%; font-size:var(--font-size-maintitle); /* 여기서부터 추가 */

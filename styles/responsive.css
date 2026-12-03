@@ -3,20 +3,29 @@
 @media screen and (min-width:320px){
 
 }
-/* --------------------------------------- 760이상 일때 태블릿모습시작 */
-@media screen and (max-width:1024px){
+/* ---------------------------------------  1120px부터 태블릿모습시작 */
+@media screen and (max-width:1120px){
     header .menu_wrap{ /* 로고~아이콘까지 */
-        max-width:1024px;
         padding:0 60px;
-        display:flex; flex-flow:row nowrap;
-        justify-content: space-between; align-items:center;
-        margin:0 auto;  height:83px; z-index:960;
     }
+    /* 로이드 로고 */
+    header .menu_wrap .logo{}
+    header .menu_wrap .logo a {width:100px; height:36px;}
+    header .menu_wrap .logo a img {width:100%;}
+    /* best ~ 런칭캘린더까지 대메뉴 */
     header .menu_wrap nav .main_menu {
-        display:flex; 
-        gap:40px;
+        gap:20px;
     }
-   header .menu_wrap nav .main_menu li a { /* best~런칭캘린더 메뉴까지 */
+    /* 태블릿 아이콘 사이즈로 변경  */
+    header .menu_wrap .snb li .search_btn {width:22px;}
+    header .menu_wrap .snb li .search_btn img{width:100%;}
+    header .menu_wrap .snb li .cart_btn{width:22px;} 
+    header .menu_wrap .snb li .cart_btn img{width:100%;}
+    header .menu_wrap .snb li .login_btn{width:22px;}
+    header .menu_wrap .snb li .login_btn img{width:100%;}
+    
+
+    header .menu_wrap nav .main_menu li a { /* best~런칭캘린더 메뉴까지 */
         font-size:var(--font-size-catetext);
     }
     /* 메뉴 오른쪽 섹션(3개 아이콘) */
